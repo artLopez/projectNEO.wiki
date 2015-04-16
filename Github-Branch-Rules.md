@@ -8,4 +8,4 @@
 <li>Features</li>
 </ul>
 
-<p>There will be a Master branch which is managed by the configuration manager, and only he/she can merge. There will also be a Development branch, this is the branch where developers will branch from to work on their dedicated features. Each developer will create branches to work on individual features. </p>
+<p>There will be a Master branch which is managed by the configuration manager, and only he/she can merge. There will also be a Development branch, this is the branch where developers will branch from to work on their dedicated features. Each developer will create branches to work on individual features. </p><br />
