@@ -1,5 +1,7 @@
 <h1>Branching Structure</h1>
 
-<li><ul>Master</ul>
-    <ul>Development</ul>
-    <ul>Features</ul></li>
+<ul style="list-style-type:disc">
+<li>Master</li>
+<li>Development</li>
+<li>Features</li>
+</ul>
