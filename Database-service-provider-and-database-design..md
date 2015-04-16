@@ -1,1 +1,1 @@
-Our team decided to AWS for our a database service provider because it works as our database server and our remote build server. We were also offered free AWS credits so it is more feasible to find a server to configure our information.  
+Our team decided to use Amazon Web server for our database service provider because it provides a remote build server. We were also offered free AWS credits so it is more feasible to find a server to configure our information.  
