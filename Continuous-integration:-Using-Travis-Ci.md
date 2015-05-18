@@ -3,7 +3,7 @@ Below is a list and brief description of configurations and pacjages required by
 
 <ul>
   <li>Composer</li>
-  <p>an application-level package manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries.![Master Branch](https://github.com/artLopez/projectNEO/blob/master/images/composer.png)/p>
+  <p>an application-level package manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries./p>
 
   <li>phpunit</li>
   <p>a unit testing framework for the PHP programming language./p>
