@@ -28,6 +28,8 @@ Below is a list and brief description of configurations and pacjages required by
 <br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis.png)
 <br/>
+![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis_execution.png)
+<br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis_yml.png)
 <br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/phpunit.png)
