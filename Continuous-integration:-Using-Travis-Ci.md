@@ -25,4 +25,11 @@ Below is a list and brief description of configurations and pacjages required by
 </P>
 </ul>  
 </P>
+<br/>
+![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis.png)
+<br/>
+![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis_yml.png)
+<br/>
+![composer](https://github.com/artLopez/projectNEO/blob/master/images/phpunit.png)
+<br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/composer.png)
