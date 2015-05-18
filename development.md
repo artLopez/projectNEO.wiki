@@ -21,3 +21,5 @@ The team used a remote production server hosted through Amazons AWS services. Th
 </ul>
 </p>
 <h2>Screenshots</h2>
+<br/>
+![composer](https://github.com/artLopez/projectNEO/blob/master/images/aws.png)
