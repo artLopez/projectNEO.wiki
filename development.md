@@ -5,9 +5,9 @@
 <p>
 Each team member used their local machines to work on their assigned section of the code. the configurations are as follows:
 <table>
- <tr><td>Hardware</td><td>OS version & Envirinment</td></tr>
-<tr><td>MacBook pro</td><td>Yosemite(10.10.3),phpStorm</td></tr>
-<tr><td>Lenovo Thinkpad</td><td>Windows(8.1),Aptana Studio 3</td></tr>
+ <tr><td>Hardware</td><td>OS version & Environment</td></tr>
+<tr><td>MacBook pro</td><td>Yosemite(10.10.3), phpStorm</td></tr>
+<tr><td>Lenovo Thinkpad</td><td>Windows(8.1), Aptana Studio 3</td></tr>
 </table>
 </p>
 <li>Development Server</li>
