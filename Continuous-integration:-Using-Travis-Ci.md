@@ -6,7 +6,7 @@ Below is a list and brief description of configurations and pacjages required by
   <p>an application-level package manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries.<br/>Composer reads composer.json for configuration instructions, this file contains information about the project, authors, where the main files are located, and required dependencies.</p>
 
   <li>phpunit</li>
-  <p>a unit testing framework for the PHP programming language./p>
+  <p>a unit testing framework for the PHP programming language.</p>
   <li>.travis.yml file</p>
   <p>Travis CI looks for this file in the root of the repository and it is used as instructions for how the build should be executed. There are four "required" commands in this file and an optional one, these are discussed below.
 <ul>
@@ -25,6 +25,8 @@ Below is a list and brief description of configurations and pacjages required by
 </P>
 </ul>  
 </P>
+<br/>
+<h2>Screenshots</h2>
 <br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis.png)
 <br/>
