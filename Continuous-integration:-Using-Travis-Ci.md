@@ -28,12 +28,12 @@ Below is a list and brief description of configurations and pacjages required by
 <br/>
 <h2>Screenshots</h2>
 <br/>
-![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis.png)
+![travis](https://github.com/artLopez/projectNEO/blob/master/images/travis.png)
 <br/>
-![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis_execution.png)
+![travis](https://github.com/artLopez/projectNEO/blob/master/images/travis_execution.png)
 <br/>
-![composer](https://github.com/artLopez/projectNEO/blob/master/images/travis_yml.png)
+![travis configuration file](https://github.com/artLopez/projectNEO/blob/master/images/travis_yml.png)
 <br/>
-![composer](https://github.com/artLopez/projectNEO/blob/master/images/phpunit.png)
+![phpunit](https://github.com/artLopez/projectNEO/blob/master/images/phpunit.png)
 <br/>
 ![composer](https://github.com/artLopez/projectNEO/blob/master/images/composer.png)
