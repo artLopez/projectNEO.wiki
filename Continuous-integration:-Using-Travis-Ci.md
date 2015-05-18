@@ -10,9 +10,9 @@ Below is a list and brief description of configurations and pacjages required by
   <p>Travis CI looks for this file in the root of the repository and it is used as instructions for how the build should be executed. There are four "required" commands in this file and an optional one, these are discussed below.
 <ul>
  <li>language</li>
- <p>This is where you specify the language of your project, Travis CI support most of the popular languages. <a href="http://docs.travis-ci.com/user/getting-started">click here for a list of supported languages.</a>/</p>
+ <p>This is where you specify the language of your project, Travis CI support most of the popular languages. <a href="http://docs.travis-ci.com/user/getting-started">click here for a list of supported languages.</a></p>
  <li>php</li>
- <p>Here you specify the versions of your language in which you would like to test. We asked Travis to test our code versus php: 5.4,5.5, and 5.6</p>
+ <p>Here you specify the versions of your language in which you would like to test. We asked Travis to test our code versus php: 5.4, 5.5, and 5.6</p>
  <li>before-install</li>
  <p>In this section you instruct Travis CI to install any dependencies required before any scripts are run. for example we used composer to manage dependencies, so we tell Travis to install or update before the script is executed. We did not need to ask that phpunit be installed because Travis CI automatically dies this for the php language.</p>
  <li>script</li>
