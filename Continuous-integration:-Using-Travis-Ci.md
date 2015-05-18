@@ -14,7 +14,7 @@ Below is a list and brief description of configurations and pacjages required by
  <li>php</li>
  <p>Here you specify the versions of your language in which you would like to test. We asked Travis to test our code versus php: 5.4,5.5, and 5.6</p>
  <li>before-install</li>
- <p>In this section you instruct Travis CI to install any dependencies required before the any scripts are run. for example we used composer to manage dependencies, so we tell Travis to install or update before the script is executed. We did not need to ask that phpunit be installed because Travis CI automatically dies this for the php language.</p>
+ <p>In this section you instruct Travis CI to install any dependencies required before any scripts are run. for example we used composer to manage dependencies, so we tell Travis to install or update before the script is executed. We did not need to ask that phpunit be installed because Travis CI automatically dies this for the php language.</p>
  <li>script</li>
  <p>In this section you specify any scripts you wish to run against your project. The script we ran was phpunit this triggers unit testing. Phpunit reads phpunit.xml for the configuration of the test.</p>
 <li>notification</li>
